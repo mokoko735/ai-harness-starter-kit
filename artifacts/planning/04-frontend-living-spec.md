@@ -25,6 +25,77 @@ library
 workspace/result
 ```
 
+## 표준 폴더 구조
+
+프론트 문서화는 아래 구조를 표준으로 사용합니다. AI 작업자는 프론트 작업 전 이 구조에서 관련 문서를 먼저 찾고, 작업 후 Browser 검증 결과와 필요한 스크린샷을 이 구조에 맞춰 갱신합니다.
+
+```text
+artifacts/frontend-spec/
+  README.md
+
+  00-design-principles.md
+  01-navigation-map.md
+  02-api-interaction-map.md
+
+  pages/
+    home/
+      spec.md
+      screenshot.png
+      states/
+        empty.png
+        loading.png
+        error.png
+
+    workspace/
+      spec.md
+      screenshot.png
+      states/
+        processing.png
+        succeeded.png
+        failed.png
+
+    library/
+      spec.md
+      screenshot.png
+
+    queue/
+      spec.md
+      screenshot.png
+
+    dashboard/
+      spec.md
+      screenshot-kanban.png
+      screenshot-list.png
+
+  components/
+    sidebar.md
+    topbar.md
+    input-panel.md
+    result-card.md
+    source-citation.md
+    status-badge.md
+
+  flows/
+    submit-primary-work/
+      flow.md
+      01-entry.png
+      02-queue.png
+      03-workspace-processing.png
+      04-workspace-result.png
+
+    open-library-result/
+      flow.md
+      01-library.png
+      02-workspace.png
+
+  verification/
+    visual-checklist.md
+    browser-test-checklist.md
+    api-contract-checklist.md
+```
+
+도메인별로 `input-panel`, `result-card`, `source-citation` 같은 컴포넌트 이름은 바꿀 수 있습니다. 예를 들어 YouTube 하네스는 `video-card`, `transcript-panel`을 쓰고, 주식 하네스는 `ticker-card`, `report-panel`을 쓸 수 있습니다. 하지만 페이지/컴포넌트/흐름/검증을 나누는 큰 구조는 유지합니다.
+
 ## 기준 화면 규칙
 
 스크린샷은 검증된 뒤에만 baseline이 됩니다.
