@@ -4,11 +4,7 @@
 
 ## 추출 원본
 
-원본 프로젝트:
-
-```text
-D:\program_develop\youtube-knowledge-system
-```
+원본 프로젝트: YouTube Knowledge System
 
 원본 프로젝트에는 YouTube 자막 처리라는 도메인 전용 내용과, AI-native 프로젝트 운영에 반복 사용할 수 있는 내용이 함께 들어 있었습니다. 이 문서는 둘을 분리해서 기록합니다.
 
