@@ -9,6 +9,18 @@ description: API, DB schema, pipeline, frontend flow, worker, control-plane, rep
 
 구현과 문서가 서로 다른 말을 하지 않도록 확인한다.
 
+## 실행 빈도
+
+문서 동기화는 모든 작은 변경마다 무겁게 실행하지 않는다.
+
+| 단계 | 문서 처리 |
+| --- | --- |
+| Quick | 문구/오타/작은 CSS처럼 계약이 바뀌지 않으면 생략 가능 |
+| Feature | API, DB, 하네스 입출력, 프론트 흐름, worker 상태가 바뀌면 관련 문서 갱신 필요 여부 확인 |
+| Milestone | checkpoint/handoff와 함께 planning, frontend-spec, verification 기록을 정리 |
+
+문서 갱신이 필요하지만 즉시 하기 어렵다면 `artifacts/improvement-log.md`에 보류 항목으로 남긴다.
+
 ## 확인 절차
 
 1. 변경 파일을 확인한다.

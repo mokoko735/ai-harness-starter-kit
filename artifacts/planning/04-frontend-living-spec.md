@@ -119,6 +119,18 @@ baseline이 바뀌면 다음을 기록합니다.
 - 제거했던 버튼/텍스트가 다시 생기지 않았는가
 - 스크린샷이 baseline과 큰 틀에서 일치하는가
 
+## 프론트 검증 강도
+
+모든 프론트 변경마다 스크린샷과 baseline을 갱신하지 않습니다. 변경 규모에 따라 검증 강도를 선택합니다.
+
+| 단계 | 사용 상황 | 처리 |
+| --- | --- | --- |
+| Quick | 작은 문구, 작은 스타일, 명백한 오타 | Browser quick check 또는 DOM 확인. 스크린샷 생략 가능 |
+| Feature | 화면 구조, API 데이터 표시, 사용자 flow 변경 | 관련 page spec 확인, Browser 확인, 필요 시 screenshot 갱신 |
+| Milestone | 프레임워크 전환, 주요 화면 완료, PR/세션 종료 전 | visual checklist, browser checklist, baseline screenshot 확인 또는 갱신 |
+
+기준 화면이 바뀌었다면 반드시 의도된 변경인지 확인하고, baseline history 또는 관련 spec에 이유를 남깁니다.
+
 ## 회귀 예시
 
 피해야 할 것:

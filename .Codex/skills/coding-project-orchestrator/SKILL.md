@@ -27,6 +27,20 @@ description: 코딩 프로젝트를 시작, 재개, 검토, 문서화, 인계할
 5. 작업 범위, 성공 기준, 승인 지점을 확인한다.
 6. 구현 또는 문서 작업을 진행한다.
 
+## 게이트 강도 선택
+
+작업을 시작할 때 아래 세 단계 중 하나를 선택한다.
+
+| 단계 | 사용 상황 | 처리 방식 |
+| --- | --- | --- |
+| Quick | 오타, 문구, 작은 CSS, 작은 문서 정리 | 빠르게 수정하고 간단 확인한다. 리뷰 파일, 스크린샷, checkpoint는 생략할 수 있다. |
+| Feature | API/DB/하네스/프론트 흐름/사용자 기능 변경 | 관련 테스트와 검증을 수행하고, 문서 동기화 필요 여부를 확인한다. |
+| Milestone | 세션 종료, PR 전, 배포 전, 여러 기능 묶음 완료 | 전체 리뷰, 테스트/lint/build, 프론트 baseline 확인, checkpoint/handoff, GitHub 작업을 묶어서 진행한다. |
+
+기본값은 Feature다. 사용자가 빠른 수정을 원하거나 변경이 작으면 Quick으로 낮추고, push/PR/배포/세션 종료처럼 경계가 생기면 Milestone으로 올린다.
+
+게이트는 개발 속도를 과도하게 늦추기 위한 것이 아니다. 작은 변경은 가볍게 처리하되, 기능 단위와 마일스톤에서는 신뢰를 회복할 수 있는 증거를 남긴다.
+
 ## AI-native 프로젝트 경계 확인
 
 의미 있는 기능마다 다음을 확인한다.
@@ -66,14 +80,29 @@ description: 코딩 프로젝트를 시작, 재개, 검토, 문서화, 인계할
 
 ## 완료 절차
 
+Quick:
+
+1. 변경 파일과 동작을 짧게 요약한다.
+2. 가장 직접적인 확인만 수행한다.
+3. 별도 기록이 필요 없으면 남기지 않는다.
+
+Feature:
+
 1. 변경 파일과 동작을 요약한다.
 2. `code-review-gate`를 실행하거나 그 기준을 적용한다.
 3. 테스트 추가/수정/삭제 여부를 확인한다.
-4. 테스트, lint, build 또는 가장 의미 있는 검증을 실행한다.
-5. 필요하면 `artifacts/verification/`에 검증 결과를 기록한다.
-6. `docs-sync-check`를 실행하거나 그 기준을 적용한다.
-7. 프로젝트 상태가 바뀌었다면 `artifacts/checkpoints/current-checkpoint.md`를 갱신한다.
-8. 인계가 필요하면 `artifacts/handoff.md`를 갱신한다.
+4. 테스트 또는 가장 의미 있는 검증을 실행한다.
+5. `docs-sync-check`를 실행하거나 그 기준을 적용한다.
+6. 필요한 경우 `artifacts/verification/` 또는 `artifacts/reviews/`에 기록한다.
+
+Milestone:
+
+1. Feature 완료 절차를 수행한다.
+2. 테스트/lint/build 또는 통합 검증을 수행한다.
+3. 프론트 변경이 있으면 baseline과 Browser 검증을 확인한다.
+4. `artifacts/checkpoints/current-checkpoint.md`를 갱신한다.
+5. 인계가 필요하면 `artifacts/handoff.md`를 갱신한다.
+6. 사용자 승인 후 GitHub push/PR 같은 외부 작업을 진행한다.
 
 ## 멈춤 조건
 
