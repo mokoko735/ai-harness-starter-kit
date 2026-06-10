@@ -1,21 +1,21 @@
-# Flow: Submit Primary Work
+﻿# Flow: Submit Primary Work
 
-## Goal
+## 목표
 
-User creates a new work item and starts or queues processing.
+사용자가 새 WorkItem을 만들고 처리하거나 queue에 넣습니다.
 
-## Steps
+## 단계
 
 | Step | Actor | Action | Expected UI |
 | --- | --- | --- | --- |
-| 1 | user | enters primary input | default page |
-| 2 | frontend | calls create API | loading |
-| 3 | backend | stores WorkItem queued | queue/dashboard updated |
-| 4 | worker | processes work | running state |
-| 5 | worker | stores result | completed state |
-| 6 | user | opens result | workspace |
+| 1 | user | primary input 입력 | default page |
+| 2 | frontend | create API 호출 | loading |
+| 3 | backend | WorkItem queued 저장 | queue/dashboard 갱신 |
+| 4 | worker | 작업 처리 | running state |
+| 5 | worker | 결과 저장 | completed state |
+| 6 | user | 결과 열기 | workspace |
 
-## Failure Paths
+## 실패 경로
 
 - invalid input
 - API failure
@@ -23,9 +23,8 @@ User creates a new work item and starts or queues processing.
 - AI/tool output failure
 - timeout
 
-## Verification
+## 검증
 
-- WorkItem is created.
-- It is not shown in library until completed.
-- Failure is visible.
-
+- WorkItem이 생성됩니다.
+- completed 전에는 library에 표시되지 않습니다.
+- 실패가 사용자에게 보입니다.

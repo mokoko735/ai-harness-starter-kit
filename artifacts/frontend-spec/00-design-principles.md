@@ -1,30 +1,29 @@
-# Design Principles
+﻿# 디자인 원칙
 
-## Product Feel
+## 제품 인상
 
-Describe the intended feel.
+제품이 어떤 느낌이어야 하는지 적습니다.
 
-Examples:
+예시:
 
-- quiet operational tool
-- dense but readable dashboard
-- research workspace
-- analysis-first professional UI
+- 조용한 운영 도구
+- 밀도 있지만 읽기 쉬운 대시보드
+- 리서치 작업 공간
+- 분석 중심의 전문 UI
 
-## General Rules
+## 일반 규칙
 
-- Prefer clarity over decoration.
-- Do not add marketing-style hero pages for work tools.
-- Preserve established sidebar/topbar layout.
-- Keep repeated work surfaces scannable.
-- Show loading, empty, and error states.
-- Make failures visible.
-- Keep action buttons tied to clear commands.
-- Do not show fake data as completed real results.
+- 장식보다 명확성을 우선합니다.
+- 업무 도구에는 불필요한 마케팅식 hero page를 만들지 않습니다.
+- 기존 sidebar/topbar layout을 유지합니다.
+- 반복적으로 보는 작업 화면은 빠르게 스캔 가능해야 합니다.
+- loading, empty, error 상태를 표시합니다.
+- 실패를 숨기지 않습니다.
+- action button은 명확한 command와 연결합니다.
+- fake data를 실제 완료 결과처럼 표시하지 않습니다.
 
-## Visual Baseline Rule
+## 시각 기준 규칙
 
-Screenshots become baselines only after user or reviewer confirmation.
+스크린샷은 사용자 또는 reviewer가 확인한 뒤에만 baseline이 됩니다.
 
-When a baseline changes, record why.
-
+baseline이 바뀌면 이유를 기록합니다.

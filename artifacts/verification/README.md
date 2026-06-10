@@ -1,17 +1,16 @@
-# Verification
+﻿# 검증 기록
 
-Store test, lint, build, browser, and manual verification evidence here.
+테스트, lint, build, Browser 확인, 수동 검증 결과를 여기에 저장합니다.
 
-Recommended file name:
+권장 파일명:
 
 ```text
 YYYY-MM-DD-topic-verification.md
 ```
 
-Include:
+포함할 내용:
 
-- command or URL tested
-- result
-- failures
-- screenshots if relevant
-
+- 실행한 명령 또는 확인한 URL
+- 결과
+- 발견한 실패
+- 관련 스크린샷이 있으면 경로

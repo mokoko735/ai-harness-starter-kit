@@ -1,27 +1,26 @@
-# Page: Library
+﻿# Page: Library
 
-## Purpose
+## 목적
 
-Show completed results only.
+완료된 결과만 보여줍니다.
 
 ## Route
 
 - `/library`
 
-## Data Dependencies
+## 데이터 의존성
 
 | Data | API | Required |
 | --- | --- | --- |
 | completed work results | `GET /api/work-items?status=completed` | yes |
 
-## Actions
+## 액션
 
 | Action | Result |
 | --- | --- |
-| click title/card | open workspace/result |
+| title/card click | workspace/result 열기 |
 
-## Must Preserve
+## 유지할 것
 
-- No explicit "open" button required if card/title is clickable.
-- Do not show queued/running/failed work as completed library results.
-
+- card/title이 클릭 가능하면 별도 "열기" 버튼은 필수 아닙니다.
+- queued/running/failed work를 완료 library 결과처럼 보여주지 않습니다.

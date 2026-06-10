@@ -1,39 +1,38 @@
-# Page: Home
+﻿# Page: Home
 
-## Purpose
+## 목적
 
-Start a new work item.
+새 WorkItem을 시작합니다.
 
 ## Route
 
 - `/`
 
-## Data Dependencies
+## 데이터 의존성
 
 | Data | API | Required |
 | --- | --- | --- |
-| none initially | none | no |
+| 초기 데이터 없음 | 없음 | no |
 
-## Layout Contract
+## 레이아웃 계약
 
-- Sidebar/topbar remain consistent with the app frame.
-- Main area focuses on one primary input.
-- Do not add unrelated previews unless explicitly requested.
+- Sidebar/topbar는 앱 프레임과 일관되게 유지합니다.
+- Main 영역은 하나의 primary input에 집중합니다.
+- 명시적으로 요청받지 않은 preview를 추가하지 않습니다.
 
-## Actions
+## 액션
 
 | Action | UI | API | Success | Failure |
 | --- | --- | --- | --- | --- |
-| create work | primary input submit | `POST /api/work-items` | queue item created | error state |
+| 작업 생성 | primary input submit | `POST /api/work-items` | queue item 생성 | error state |
 
-## States
+## 상태
 
 - default
 - loading
 - error
 
-## Must Preserve
+## 유지할 것
 
-- Single clear primary action.
-- No fake completed result shown after submit.
-
+- 하나의 명확한 primary action.
+- submit 후 fake completed result를 보여주지 않습니다.

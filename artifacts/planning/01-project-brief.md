@@ -1,47 +1,46 @@
-# 01. Project Brief
+﻿# 01. 프로젝트 개요
 
-## Purpose
+## 목적
 
-Describe what this project helps the user do.
+이 프로젝트가 사용자의 어떤 일을 도와주는지 설명합니다.
 
-## Target Users
+## 대상 사용자
 
-- Primary user:
-- Power user:
-- Admin/operator:
+- 주요 사용자:
+- 파워 유저:
+- 관리자/운영자:
 
-## MVP Scope
+## MVP 범위
 
-What must be implemented first:
+먼저 반드시 구현할 것:
 
-- 
+-
 
-What is intentionally deferred:
+의도적으로 뒤로 미룰 것:
 
-- 
+-
 
-## Core Work Items
+## 핵심 작업 단위
 
-Define the main unit of work.
+이 프로젝트에서 가장 중요한 작업 단위를 정의합니다.
 
 ```text
 WorkItem
-  = one user-requested task that can be queued, processed, monitored, and saved
+  = queue에 넣고, 처리하고, 관제하고, 결과로 저장할 수 있는 하나의 사용자 요청 작업
 ```
 
-Examples:
+예시:
 
-- 
+-
 
-## Success Criteria
+## 성공 기준
 
-- 
+-
 
-## Non-Goals
+## 하지 않을 것
 
-- 
+-
 
-## Open Questions
+## 열린 질문
 
-- 
-
+-

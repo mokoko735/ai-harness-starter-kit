@@ -1,45 +1,45 @@
----
+﻿---
 name: docs-sync-check
-description: Use after API, DB schema, pipeline, frontend flow, worker, control-plane, or repository operation changes to keep docs aligned with implementation.
+description: API, DB schema, pipeline, frontend flow, worker, control-plane, repository operation 변경 후 구현과 문서가 맞는지 확인할 때 사용한다.
 ---
 
 # Docs Sync Check
 
-## Purpose
+## 목적
 
-Keep implementation and documentation from saying different things.
+구현과 문서가 서로 다른 말을 하지 않도록 확인한다.
 
-## Check Procedure
+## 확인 절차
 
-1. Review changed files.
-2. Classify changed areas.
-3. Find related planning docs.
-4. Decide if docs need updates.
-5. Apply small updates immediately when safe.
-6. Record deferred documentation work in `artifacts/improvement-log.md` or a review note.
+1. 변경 파일을 확인한다.
+2. 변경 영역을 분류한다.
+3. 관련 planning 문서를 찾는다.
+4. 문서 갱신 필요 여부를 판단한다.
+5. 안전한 작은 갱신은 바로 반영한다.
+6. 보류한 문서 작업은 `artifacts/improvement-log.md` 또는 review note에 기록한다.
 
-## Area Map
+## 영역별 확인 문서
 
-| Changed area | Check |
+| 변경 영역 | 확인 문서 |
 | --- | --- |
-| product scope | `artifacts/planning/01-project-brief.md` |
-| architecture | `artifacts/planning/02-architecture.md` |
-| data/API | `artifacts/planning/03-data-and-api.md` |
-| frontend | `artifacts/planning/04-frontend-living-spec.md`, `artifacts/frontend-spec/` |
-| harness/worker | `artifacts/planning/05-harness-worker-and-queue.md` |
-| repository/CI/GitHub | `artifacts/planning/06-repository-operations.md` |
-| code organization | `artifacts/planning/07-code-organization.md` |
-| control plane | `artifacts/planning/08-control-plane.md` |
+| 제품 범위 | `artifacts/planning/01-project-brief.md` |
+| 아키텍처 | `artifacts/planning/02-architecture.md` |
+| 데이터/API | `artifacts/planning/03-data-and-api.md` |
+| 프론트 | `artifacts/planning/04-frontend-living-spec.md`, `artifacts/frontend-spec/` |
+| 하네스/워커 | `artifacts/planning/05-harness-worker-and-queue.md` |
+| 저장소/CI/GitHub | `artifacts/planning/06-repository-operations.md` |
+| 코드 구조 | `artifacts/planning/07-code-organization.md` |
+| 관제 시스템 | `artifacts/planning/08-control-plane.md` |
 
-## Decision Rules
+## 판단 규칙
 
-- If docs are future plans, mark them as planned.
-- If implementation differs from docs, update one of them.
-- Do not write uncertain ideas as settled decisions.
-- Keep human-readable planning docs short.
-- Move detailed debate into separate docs when needed.
+- 문서가 미래 계획이면 `planned`로 둔다.
+- 구현이 문서와 다르면 둘 중 하나를 수정한다.
+- 확정되지 않은 아이디어를 결정처럼 쓰지 않는다.
+- 사람용 planning 문서는 짧게 유지한다.
+- 긴 논의는 별도 문서로 분리한다.
 
-## Output Template
+## 출력 템플릿
 
 ```md
 # Docs Sync Check
@@ -56,4 +56,3 @@ Keep implementation and documentation from saying different things.
 
 -
 ```
-

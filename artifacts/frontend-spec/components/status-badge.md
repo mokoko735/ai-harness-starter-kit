@@ -1,10 +1,10 @@
-# Component: Status Badge
+﻿# Component: Status Badge
 
-## Purpose
+## 목적
 
-Show work/job status consistently.
+work/job 상태를 일관되게 보여줍니다.
 
-## Statuses
+## 상태
 
 - queued
 - running
@@ -13,9 +13,8 @@ Show work/job status consistently.
 - failed
 - archived
 
-## Rules
+## 규칙
 
-- Failed must be visually distinct.
-- Completed should not be used for partially finished work.
-- Needs review should indicate human attention is required.
-
+- failed는 시각적으로 분명히 구분합니다.
+- 부분 완료 작업에 completed를 사용하지 않습니다.
+- needs_review는 사람 확인이 필요하다는 의미가 드러나야 합니다.

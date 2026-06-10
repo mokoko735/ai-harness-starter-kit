@@ -1,32 +1,31 @@
-# Page: Workspace
+﻿# Page: Workspace
 
-## Purpose
+## 목적
 
-Inspect one completed or processing work item in detail.
+하나의 완료 또는 처리 중인 WorkItem을 상세히 확인합니다.
 
 ## Route
 
 - `/workspace/:id`
 
-## Data Dependencies
+## 데이터 의존성
 
 | Data | API | Required |
 | --- | --- | --- |
 | work item | `GET /api/work-items/{id}` | yes |
-| result | `GET /api/work-items/{id}/result` | when completed |
+| result | `GET /api/work-items/{id}/result` | completed일 때 |
 
-## Layout Contract
+## 레이아웃 계약
 
-Adapt to the domain, but keep a clear split between:
+도메인에 맞게 조정하되 다음 구분은 명확히 유지합니다.
 
-- target/source information
-- generated result
-- evidence/source references
-- processing status
+- 대상/source 정보
+- 생성된 결과
+- 근거/source reference
+- 처리 상태
 
-## Must Preserve
+## 유지할 것
 
-- Result claims should link to evidence when possible.
-- Evidence citations should be human-readable.
-- Failed/processing states should not look like completed results.
-
+- 결과 문장은 가능하면 근거와 연결합니다.
+- evidence citation은 사람이 읽을 수 있어야 합니다.
+- failed/processing 상태를 completed result처럼 보이게 하지 않습니다.

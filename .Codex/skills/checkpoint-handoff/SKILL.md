@@ -1,66 +1,65 @@
----
+﻿---
 name: checkpoint-handoff
-description: Use before ending work, switching chats, handing off to another agent, or resuming a long-running project.
+description: 작업 종료, 새 채팅 이동, 다른 에이전트 인계, 장기 프로젝트 재개 전에 사용한다.
 ---
 
 # Checkpoint Handoff
 
-## Purpose
+## 목적
 
-Let the next chat, next agent, or future human continue without reading a long conversation.
+다음 채팅, 다음 에이전트, 미래의 사람이 긴 대화 전체를 읽지 않고도 이어갈 수 있게 한다.
 
-## Files To Update
+## 갱신 대상
 
 - `artifacts/checkpoints/current-checkpoint.md`
 - `artifacts/handoff.md`
-- optionally `artifacts/improvement-log.md`
+- 필요 시 `artifacts/improvement-log.md`
 
-## Procedure
+## 절차
 
-1. Summarize completed work.
-2. Separate unfinished work.
-3. List the next 3-5 recommended tasks.
-4. Record run commands, ports, env vars, and known working URLs.
-5. Record failures, caveats, unresolved questions, and user preferences.
-6. Link to detailed docs instead of repeating them.
+1. 완료된 일을 요약한다.
+2. 끝나지 않은 일을 분리한다.
+3. 다음 추천 작업을 3~5개로 정리한다.
+4. 실행 명령, 포트, 환경 변수, 확인된 URL을 기록한다.
+5. 실패, 주의점, 미해결 질문, 사용자 선호를 기록한다.
+6. 긴 상세 설명은 반복하지 말고 관련 문서로 링크한다.
 
-## Current Checkpoint Template
+## Current Checkpoint 템플릿
 
 ```md
 # Current Checkpoint
 
-## Current State
+## 현재 상태
 
-## Completed
+## 완료된 것
 
-## Remaining
+## 남은 것
 
-## Next Recommended Work
+## 다음 추천 작업
 
-## Commands And Environment
+## 명령과 환경
 
-## Cautions
+## 주의
 ```
 
-## Handoff Template
+## Handoff 템플릿
 
 ```md
 # Handoff
 
-## Project
+## 프로젝트
 
-## Current State
+## 현재 상태
 
-## Important Decisions
+## 중요한 결정
 
-## Next Work
+## 다음 작업
 
-## Cautions
+## 주의
 ```
 
-## Quality Bar
+## 품질 기준
 
-- readable in 1-2 minutes
-- usable as the first prompt in a new chat
-- links to detailed docs instead of duplicating them
-
+- 1~2분 안에 읽을 수 있어야 한다.
+- 새 채팅의 첫 메시지로 붙여 넣어도 이어갈 수 있어야 한다.
+- 상세 문서를 반복하지 않고 링크한다.

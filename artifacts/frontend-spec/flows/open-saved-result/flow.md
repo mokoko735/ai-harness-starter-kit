@@ -1,20 +1,19 @@
-# Flow: Open Saved Result
+﻿# Flow: Open Saved Result
 
-## Goal
+## 목표
 
-User opens a completed result from Library.
+사용자가 Library에서 완료 결과를 엽니다.
 
-## Steps
+## 단계
 
 | Step | Actor | Action | Expected UI |
 | --- | --- | --- | --- |
-| 1 | user | opens Library | completed result list |
-| 2 | user | clicks card/title | workspace route |
-| 3 | frontend | loads result API | loading then detail |
+| 1 | user | Library 열기 | completed result list |
+| 2 | user | card/title click | workspace route |
+| 3 | frontend | result API load | loading 후 detail |
 
-## Verification
+## 검증
 
-- Library includes completed results only.
-- Card/title click navigates correctly.
-- Workspace shows result and evidence.
-
+- Library에는 completed result만 있습니다.
+- card/title click이 올바르게 이동합니다.
+- Workspace가 result와 evidence를 보여줍니다.

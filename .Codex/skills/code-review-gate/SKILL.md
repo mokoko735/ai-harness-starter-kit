@@ -1,18 +1,18 @@
----
+﻿---
 name: code-review-gate
-description: Use after feature, bugfix, API, DB, harness, frontend, or infrastructure changes and before claiming completion.
+description: 기능, 버그 수정, API, DB, 하네스, 프론트, 인프라 변경 후 완료 선언 전에 사용한다.
 ---
 
 # Code Review Gate
 
-## Purpose
+## 목적
 
-Prevent "it seems done" from becoming the completion standard. Review bugs, contract mismatches, missing tests, missing docs, and deleted test coverage.
+"된 것 같다"를 완료 기준으로 삼지 않는다. 버그 가능성, 계약 불일치, 테스트 누락, 문서 누락, 테스트 삭제를 점검한다.
 
-## Review Order
+## 리뷰 순서
 
-1. Check changed files.
-2. Group changes by area:
+1. 변경 파일 목록을 확인한다.
+2. 변경을 영역별로 분류한다.
    - frontend
    - backend
    - harness
@@ -21,52 +21,52 @@ Prevent "it seems done" from becoming the completion standard. Review bugs, cont
    - docs
    - infra
    - tests
-3. Identify behavioral risks.
-4. Check test additions, modifications, and deletions.
-5. If a test was deleted, record why and what replaces it.
-6. List findings by severity.
-7. Fix required issues or record why they are deferred.
-8. Save review notes under `artifacts/reviews/{date}-{topic}.md` when the change is meaningful.
+3. 동작상 위험을 찾는다.
+4. 테스트 추가, 수정, 삭제를 별도로 확인한다.
+5. 삭제된 테스트가 있으면 이유와 대체 검증을 기록한다.
+6. 발견 사항을 심각도 순으로 정리한다.
+7. 반드시 수정할 문제를 수정하거나, 보류 이유를 기록한다.
+8. 의미 있는 변경이면 `artifacts/reviews/{date}-{topic}.md`에 리뷰를 저장한다.
 
-## Review Questions
+## 리뷰 질문
 
-- Does the API response match frontend usage?
-- Does the DB schema match persistence logic?
-- Are raw inputs preserved when preservation matters?
-- Are derived outputs traceable to their source inputs?
-- Are failed states visible instead of hidden?
-- Are AI/tool output errors handled?
-- Are retries, timeouts, and stale running jobs considered?
-- Does the harness output match backend storage contracts?
-- Are tests covering the most important boundary?
-- Were any tests deleted?
-- Do planning docs need updates?
+- API 응답과 프론트 사용 방식이 맞는가?
+- DB schema와 저장 로직이 맞는가?
+- raw input 보존이 필요한 경우 그 원칙을 지키는가?
+- 파생 산출물이 원본 input/source까지 추적 가능한가?
+- 실패 상태가 숨겨지지 않고 보이는가?
+- AI/도구 출력 오류가 처리되는가?
+- retry, timeout, stale running job을 고려했는가?
+- 하네스 출력이 백엔드 저장 계약과 일치하는가?
+- 테스트가 중요한 경계를 커버하는가?
+- 테스트가 삭제되었는가?
+- planning 문서 갱신이 필요한가?
 
-## Test Preservation Rule
+## 테스트 보존 원칙
 
-Do not delete these without explicit reason:
+아래 테스트는 명확한 이유 없이 삭제하지 않는다.
 
-- requirement tests
-- bug reproduction tests
-- API/DB/schema/pipeline contract tests
-- regression tests for previous failures
-- tests that guard common AI mistakes
+- 요구사항을 표현하는 테스트
+- 버그 재현 테스트
+- API/DB/schema/pipeline 계약 테스트
+- 이전 실패의 회귀 테스트
+- AI가 다시 실수하기 쉬운 경계 테스트
 
-Deletable with explanation:
+설명 후 삭제 가능한 테스트:
 
-- one-off scratch tests
-- tests based on a wrong assumption
-- tests replaced by clearer equivalent coverage
-- files that were never part of the suite
+- 일회성 scratch 테스트
+- 잘못된 가정에 기반한 테스트
+- 더 명확한 동등 테스트로 대체된 테스트
+- test suite에 포함되지 않았던 파일
 
-## Output Template
+## 출력 템플릿
 
 ```md
 # Review: {topic}
 
 ## Findings
 
-- [severity] file:line - description
+- [severity] file:line - 설명
 
 ## Open Questions
 
@@ -88,4 +88,3 @@ Deletable with explanation:
 
 -
 ```
-

@@ -1,10 +1,10 @@
-# Frontend Spec
+﻿# Frontend Spec
 
-This folder is the visual and interaction contract for frontend work.
+이 폴더는 프론트 작업의 시각/상호작용 계약입니다.
 
-Use it to prevent UI drift during AI-assisted development.
+AI 주도 개발 중 UI가 의도와 달라지는 것을 막기 위해 사용합니다.
 
-## Structure
+## 구조
 
 ```text
 frontend-spec/
@@ -17,7 +17,6 @@ frontend-spec/
   verification/
 ```
 
-## Rule
+## 규칙
 
-Frontend changes are not complete until the relevant spec, browser behavior, and visual baseline have been considered.
-
+프론트 변경은 관련 spec, Browser 동작, 시각 baseline을 확인한 뒤에만 완료로 봅니다.

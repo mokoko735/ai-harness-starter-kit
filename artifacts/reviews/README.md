@@ -1,10 +1,11 @@
-# Reviews
+﻿# 리뷰 기록
 
-Store code review gate results here.
+코드 리뷰 게이트 결과를 여기에 저장합니다.
 
-Recommended file name:
+권장 파일명:
 
 ```text
 YYYY-MM-DD-topic-review.md
 ```
 
+리뷰 파일은 요약보다 발견한 문제를 먼저 적습니다.

@@ -1,12 +1,12 @@
-# 08. Control Plane
+﻿# 08. Control Plane
 
-## Purpose
+## 목적
 
-The control plane is the surface for monitoring and commanding work.
+Control Plane은 작업을 관제하고 명령을 내리는 화면/시스템입니다.
 
-It may be part of the current app at first and later become a separate project.
+초기에는 현재 앱 안의 대시보드일 수 있고, 나중에는 별도 프로젝트로 분리될 수 있습니다.
 
-## Required Concepts
+## 필수 개념
 
 - WorkItem
 - Job
@@ -16,9 +16,9 @@ It may be part of the current app at first and later become a separate project.
 - Agent/Worker identity
 - Error and retry state
 
-## Dashboard Views
+## 대시보드 뷰
 
-Start with:
+처음에는 다음 상태로 시작합니다.
 
 ```text
 Queued
@@ -28,23 +28,21 @@ Completed
 Failed
 ```
 
-Support list and kanban views when useful.
+필요하면 list view와 kanban view를 함께 제공합니다.
 
-## Command Flow
+## 명령 흐름
 
 ```text
-User action
-  -> API stores command
-  -> scheduler reads command
-  -> worker starts/stops/retries work
-  -> status updates in DB
-  -> frontend receives polling/SSE update
-  -> UI confirms final state
+사용자 액션
+  -> API가 command 저장
+  -> scheduler가 command 확인
+  -> worker가 작업 시작/중단/재시도
+  -> DB에 status 갱신
+  -> frontend가 polling/SSE로 상태 수신
+  -> UI가 최종 상태 확정
 ```
 
-## Commands
-
-Examples:
+## 명령 예시
 
 - start
 - retry
@@ -54,9 +52,9 @@ Examples:
 - mark_needs_review
 - archive
 
-## Observability
+## 관측 가능성
 
-Each job should eventually expose:
+각 job은 최종적으로 다음을 보여줄 수 있어야 합니다.
 
 - input
 - current step
@@ -66,9 +64,8 @@ Each job should eventually expose:
 - artifacts
 - error code/message
 - retry count
-- token/usage summary if available
+- token/usage summary, 가능한 경우
 
-## MVP Boundary
+## MVP 경계
 
-It is acceptable for early MVP control-plane screens to show status only. But the API and DB should not prevent later command-driven orchestration.
-
+초기 MVP의 control-plane 화면은 상태 표시만 해도 됩니다. 하지만 API와 DB 구조는 나중에 command-driven orchestration으로 확장할 수 있어야 합니다.
